@@ -9613,7 +9613,7 @@ const fh = Ad(ch),
       alt: "Music Video ไม่โกรธมั้ง",
       link: "https://youtu.be/ZM6rOA1xTYg?si=hbji4nGahPAqLCOP"
   }, {
-      url: "../assets/image/bank01.png",
+      url: "../assets/image/bank01.jpg",
       alt: "This Is Bank"
   }, {
       url: "../assets/image/cat_judge.png",
